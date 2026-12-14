@@ -1,7 +1,7 @@
 /*
 Stimulsoft.Reports.JS
-Version: 2026.4.4
-Build date: 2026.11.25
+Version: 2026.4.5
+Build date: 2026.12.10
 License: https://www.stimulsoft.com/en/licensing/reports
 */
 using System;
@@ -184,7 +184,7 @@ namespace AspNetDataAdapters
                     inputStream.Close();
             }
 
-            result.HandlerVersion = "2026.4.4";
+            result.HandlerVersion = "2026.4.5";
             result.CheckVersion = true;
 
             context.Response.Headers.Add("Access-Control-Allow-Origin", "*");
